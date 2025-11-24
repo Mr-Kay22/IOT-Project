@@ -1,0 +1,58 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.env
+.venv
+.venv/
+.idea/
+.vscode/
+env/
+venv/
+venv/*
+\.venv\
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.pytest_cache/
+build/
+dist/
+*.egg-info/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+*.log
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+*.so
+*.dSYM
+Thumbs.db
+.DS_Store
+
+# Windows-specific
+ehthumbs.db
+Icon?
+
+# Jupyter
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Editor folders
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Node
+node_modules/
+
+# Sensitive or local env
+.env
+*.pem
